@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.0.0.exe"><img src="imagens/baixar.png" alt="Baixar o Kuvix" width="300"></a>
+  <a href="https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.1.0.exe"><img src="imagens/baixar.png" alt="Baixar o Kuvix" width="300"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redumbra/kuvix/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-1.0.0-E92847?style=flat-square" alt="Versão 1.0.0"></a>
+  <a href="https://github.com/Redumbra/kuvix/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-E92847?style=flat-square" alt="Versão 1.1.0"></a>
   <img src="https://img.shields.io/badge/Windows-10%20e%2011-3A3541?style=flat-square" alt="Windows 10 e 11">
   <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-3A3541?style=flat-square" alt="Grátis">
   <img src="https://img.shields.io/badge/idioma-portugu%C3%AAs-3A3541?style=flat-square" alt="Em português">
@@ -59,9 +59,9 @@ O Kuvix é um otimizador de Windows para quem joga. Ele olha o seu PC, mostra o 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="imagens/aplicativos.png" alt="Tela Aplicativos, com os programas e o tamanho de cada um">
+      <img src="imagens/aplicativos.png" alt="Tela Aplicativos, com o ícone e o tamanho de cada programa">
       <h3>Tira o que você não usa</h3>
-      <p>Lista os programas do maior para o menor. Drivers, antivírus e peças que os jogos usam ficam protegidos com um cadeado.</p>
+      <p>Lista os programas do maior para o menor, com o ícone de cada um. Mostra até os que foram instalados por fora e o Windows não anotou. Drivers, antivírus e peças que os jogos usam ficam protegidos com um cadeado.</p>
     </td>
     <td width="50%" valign="top">
       <img src="imagens/avancado.png" alt="Tela Modo avançado, com o ganho e o risco de cada ajuste">
@@ -201,7 +201,7 @@ Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC.
 
 ## Como instalar
 
-1. **[Baixe o Instalar-Kuvix-1.0.0.exe](https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.0.0.exe)**, com 49 MB
+1. **[Baixe o Instalar-Kuvix-1.1.0.exe](https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.1.0.exe)**, com 49 MB
 2. Abra o arquivo e siga as telas
 3. Abra o Kuvix, olhe a lista do que vai ser feito e clique em **Otimizar**
 
