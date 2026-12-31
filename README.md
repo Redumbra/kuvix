@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.1.0.exe"><img src="imagens/baixar.png" alt="Baixar o Kuvix" width="300"></a>
+  <a href="https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.2.0.exe"><img src="imagens/baixar.png" alt="Baixar o Kuvix" width="300"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Redumbra/kuvix/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-1.1.0-E92847?style=flat-square" alt="Versão 1.1.0"></a>
+  <a href="https://github.com/Redumbra/kuvix/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-1.2.0-E92847?style=flat-square" alt="Versão 1.2.0"></a>
   <img src="https://img.shields.io/badge/Windows-10%20e%2011-3A3541?style=flat-square" alt="Windows 10 e 11">
   <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-3A3541?style=flat-square" alt="Grátis">
   <img src="https://img.shields.io/badge/idioma-portugu%C3%AAs-3A3541?style=flat-square" alt="Em português">
@@ -40,6 +40,18 @@ O Kuvix é um otimizador de Windows para quem joga. Ele olha o seu PC, mostra o 
       <p>Monitor de 144 Hz rodando em 60, memória abaixo da velocidade que você comprou, driver velho, jogo no HD, programas pesados abertos. O Kuvix diz o que é e o que fazer.</p>
     </td>
     <td width="50%" valign="top">
+      <img src="imagens/modojogo.png" alt="Tela Meus jogos, com o Modo Jogo ligado">
+      <h3>Segura o resto enquanto você joga</h3>
+      <p>Abra o jogo pelo Kuvix. Os outros programas só usam o processador que o jogo não quiser, e a energia vai para o máximo. Quem está com som fica livre. Quando o jogo fecha, tudo volta ao normal.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/laboratorio.png" alt="Tela Laboratório, com os ajustes testados e o que cada um fez">
+      <h3>Prova cada truque no seu PC</h3>
+      <p>O Laboratório mede o seu jogo sem e com cada ajuste famoso do registro, duas vezes de cada. Só fica ligado o que aumentou o FPS no seu PC.</p>
+    </td>
+    <td width="50%" valign="top">
       <img src="imagens/jogos.png" alt="Tela Jogos, com o FPS medido e os programas para fechar">
       <h3>Mede o FPS de verdade</h3>
       <p>Conta os quadros do seu jogo por 1 minuto, mostra a média e as travadinhas e diz se o limite é a placa de vídeo ou o processador. Meça antes e depois, e compare.</p>
@@ -64,9 +76,9 @@ O Kuvix é um otimizador de Windows para quem joga. Ele olha o seu PC, mostra o 
       <p>Lista os programas do maior para o menor, com o ícone de cada um. Mostra até os que foram instalados por fora e o Windows não anotou. Drivers, antivírus e peças que os jogos usam ficam protegidos com um cadeado.</p>
     </td>
     <td width="50%" valign="top">
-      <img src="imagens/avancado.png" alt="Tela Modo avançado, com o ganho e o risco de cada ajuste">
-      <h3>Guarda o arriscado em um lugar só</h3>
-      <p>O que troca segurança por desempenho fica no modo avançado, desligado. Cada ajuste pede confirmação, e nenhum perfil liga sozinho.</p>
+      <img src="imagens/rodando.png" alt="Tela Rodando agora, com a memória e o processador de cada programa">
+      <h3>Mostra quem pesa agora</h3>
+      <p>Memória e processador de cada programa, com botão para fechar. Na aba ao lado, você liga e desliga o que abre com o Windows, um por um, inclusive os serviços que outros programas colocaram.</p>
     </td>
   </tr>
 </table>
@@ -86,6 +98,18 @@ Para conferir se o número está certo, fizemos um programa que desenha em um ri
 
 Se a diferença entre duas medições for menor que 3%, o Kuvix diz **"Sem diferença que dê para sentir"**. Se piorou, ele também diz.
 
+## O Modo Jogo, medido
+
+Fizemos um jogo de teste que gasta bastante processador e colocamos um programa pesado para brigar com ele, em um PC com 4 núcleos:
+
+| Programa pesado ao fundo | Windows 10, sem e com | Windows 11, sem e com |
+|---|---|---|
+| Médio | 47 e 62 FPS | Sem diferença clara |
+| Lotando o processador | 26 e 64 FPS | 60 e 65 FPS |
+| Exagerado | 15 e 64 FPS | De nenhuma diferença até 51 e 66 FPS |
+
+No Windows 11 o ganho varia e pode ser zero, porque ele já segura sozinho parte do que está minimizado. São casos difíceis, feitos de propósito: se não há nada pesado aberto, ou se o limite é a placa de vídeo, o Modo Jogo não muda o FPS. O Laboratório diz como é no seu PC.
+
 ## Três jeitos de usar
 
 | Perfil | Para quem | O que faz |
@@ -98,7 +122,7 @@ Impressora, Bluetooth, hibernação, Copilot e Xbox nunca entram em um perfil. S
 
 ## Todos os ajustes
 
-Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC.
+Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC. O que troca segurança por desempenho fica no modo avançado, desligado: pede confirmação, e nenhum perfil liga sozinho.
 
 <details>
 <summary><b>Jogos</b>, 7 ajustes</summary>
@@ -193,6 +217,7 @@ Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC.
 | Truque famoso | Por que ficou de fora |
 |---|---|
 | Limpar a memória RAM | Joga fora o que o Windows guardou para abrir rápido. No melhor caso, não muda nada |
+| `SystemResponsiveness` em zero | A [Microsoft explica](https://learn.microsoft.com/en-us/windows/win32/procthread/multimedia-class-scheduler-service): abaixo de 10, o Windows usa 20, que já é o normal |
 | Limpar o registro | Não deixa o PC mais rápido, e um erro pode obrigar a reinstalar o Windows |
 | Comandos `bcdedit` para FPS | O PC pode não ligar mais |
 | Desligar o arquivo de paginação | Os jogos podem fechar sozinhos |
@@ -201,7 +226,7 @@ Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC.
 
 ## Como instalar
 
-1. **[Baixe o Instalar-Kuvix-1.1.0.exe](https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.1.0.exe)**, com 49 MB
+1. **[Baixe o Instalar-Kuvix-1.2.0.exe](https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.2.0.exe)**, com 49 MB
 2. Abra o arquivo e siga as telas
 3. Abra o Kuvix, olhe a lista do que vai ser feito e clique em **Otimizar**
 
@@ -230,7 +255,7 @@ O Kuvix anota como cada coisa estava antes de mexer e cria um ponto de restaura�
 <summary><b>Ele mexe nos meus jogos?</b></summary>
 <br>
 
-Não. O Kuvix não entra no jogo, não muda os arquivos dele e não mostra nada por cima. O medidor só lê o que o próprio Windows já anota sobre os quadros.
+Não. O Kuvix não entra no jogo, não muda os arquivos dele e não mostra nada por cima. O medidor só lê o que o próprio Windows já anota sobre os quadros, e o Modo Jogo mexe apenas na prioridade dos **outros** programas.
 
 Uma atenção: alguns jogos com anti-cheat pedem a Integridade de Memória ligada. Desligar ela, no modo avançado, pode impedir esses jogos de abrir.
 </details>
