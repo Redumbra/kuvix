@@ -1,39 +1,283 @@
-# Kuvix
+<p align="center">
+  <img src="imagens/capa.png" alt="Kuvix: acha o que segura o seu FPS" width="100%">
+</p>
 
-Otimizador de Windows 10 e 11 para quem joga. Em português e de graça.
+<p align="center">
+  <a href="https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.0.0.exe"><img src="imagens/baixar.png" alt="Baixar o Kuvix" width="300"></a>
+</p>
 
-**Está em fase de teste.** A análise e o medidor de FPS funcionam para todo mundo. Os ajustes só mudam o Windows de quem foi convidado para testar.
+<p align="center">
+  <a href="https://github.com/Redumbra/kuvix/releases/latest"><img src="https://img.shields.io/badge/vers%C3%A3o-1.0.0-E92847?style=flat-square" alt="Versão 1.0.0"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20e%2011-3A3541?style=flat-square" alt="Windows 10 e 11">
+  <img src="https://img.shields.io/badge/pre%C3%A7o-gr%C3%A1tis-3A3541?style=flat-square" alt="Grátis">
+  <img src="https://img.shields.io/badge/idioma-portugu%C3%AAs-3A3541?style=flat-square" alt="Em português">
+  <img src="https://img.shields.io/badge/conta-n%C3%A3o%20precisa-3A3541?style=flat-square" alt="Não precisa de conta">
+</p>
 
-## Baixar
+<p align="center">
+  <a href="#o-que-ele-faz">O que ele faz</a> &nbsp;|&nbsp;
+  <a href="#o-fps-é-medido-não-estimado">FPS medido</a> &nbsp;|&nbsp;
+  <a href="#todos-os-ajustes">Todos os ajustes</a> &nbsp;|&nbsp;
+  <a href="#como-instalar">Como instalar</a> &nbsp;|&nbsp;
+  <a href="#perguntas-comuns">Perguntas</a>
+</p>
 
-Pegue o arquivo `Instalar-Kuvix` na página da [versão mais nova](https://github.com/Redumbra/kuvix/releases/latest). Os outros arquivos de lá servem para o próprio Kuvix conferir as atualizações.
+<br>
 
-O Windows pode avisar que o programa é de um editor desconhecido, porque o Kuvix ainda não tem a assinatura digital paga. Baixe só por esta página.
+O Kuvix é um otimizador de Windows para quem joga. Ele olha o seu PC, mostra o que está segurando os jogos, faz os ajustes que você escolher e mede o FPS para provar se adiantou. Tudo que ele muda fica anotado, para você desfazer quando quiser.
+
+<p align="center">
+  <img src="imagens/inicio.png" alt="Tela inicial do Kuvix, com o uso do PC, o botão Otimizar e a lista do que vai ser feito" width="92%">
+</p>
 
 ## O que ele faz
 
-- **Analisa o PC:** monitor abaixo dos Hz certos, memória abaixo da velocidade, driver velho, jogo em HD, programas pesados abertos
-- **Mede o FPS de verdade**, no seu jogo, e diz se o limite é a placa de vídeo ou o processador
-- **Compara antes e depois**, e avisa quando não houve diferença
-- **Fecha o que pesa** antes de jogar, só o que você marcar
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/analise.png" alt="Tela Análise, com três problemas encontrados e o que está certo">
+      <h3>Acha o que segura o seu PC</h3>
+      <p>Monitor de 144 Hz rodando em 60, memória abaixo da velocidade que você comprou, driver velho, jogo no HD, programas pesados abertos. O Kuvix diz o que é e o que fazer.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="imagens/jogos.png" alt="Tela Jogos, com o FPS medido e os programas para fechar">
+      <h3>Mede o FPS de verdade</h3>
+      <p>Conta os quadros do seu jogo por 1 minuto, mostra a média e as travadinhas e diz se o limite é a placa de vídeo ou o processador. Meça antes e depois, e compare.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/ajustes.png" alt="Tela Ajustes, com o que cada um melhora e o que você perde">
+      <h3>Explica cada ajuste antes de fazer</h3>
+      <p>Cada um mostra o que melhora e o que você perde. Se você tem impressora ou fone Bluetooth, ele avisa antes de desligar.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="imagens/desfazer.png" alt="Tela Desfazer, com tudo que foi feito em cada dia">
+      <h3>Desfaz do jeito que estava</h3>
+      <p>Não volta para o padrão do Windows: volta para o que <b>você</b> tinha. Um ajuste ou tudo de uma vez, mesmo se faltar energia no meio. Só limpeza de arquivos não tem volta, e o Kuvix avisa.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="imagens/aplicativos.png" alt="Tela Aplicativos, com os programas e o tamanho de cada um">
+      <h3>Tira o que você não usa</h3>
+      <p>Lista os programas do maior para o menor. Drivers, antivírus e peças que os jogos usam ficam protegidos com um cadeado.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="imagens/avancado.png" alt="Tela Modo avançado, com o ganho e o risco de cada ajuste">
+      <h3>Guarda o arriscado em um lugar só</h3>
+      <p>O que troca segurança por desempenho fica no modo avançado, desligado. Cada ajuste pede confirmação, e nenhum perfil liga sozinho.</p>
+    </td>
+  </tr>
+</table>
 
-## Como os ajustes funcionam
+<sub>As imagens mostram um PC de exemplo, com jogos e números inventados. No seu PC, os números são os do seu PC.</sub>
 
-- Mostra cada ajuste com o que melhora e o que você perde
-- Você escolhe o que ligar
-- Guarda como cada coisa estava antes, e desfaz quando você quiser
-- Não promete FPS: o ganho muda de PC para PC
+## O FPS é medido, não estimado
+
+Muito otimizador mostra "+40% de FPS" sem nunca ter olhado para o seu jogo. O Kuvix conta os quadros no seu PC, com o [PresentMon](https://github.com/GameTechDev/PresentMon), a ferramenta da Intel que os sites de teste usam.
+
+Para conferir se o número está certo, fizemos um programa que desenha em um ritmo combinado e medimos:
+
+| | FPS certo | Medido no Windows 10 | Medido no Windows 11 |
+|---|---|---|---|
+| Média | 96,15 | 96,13 | 96,20 |
+| Travadinhas (1% mais lentos) | 20,0 | 19,8 | 19,8 |
+
+Se a diferença entre duas medições for menor que 3%, o Kuvix diz **"Sem diferença que dê para sentir"**. Se piorou, ele também diz.
+
+## Três jeitos de usar
+
+| Perfil | Para quem | O que faz |
+|---|---|---|
+| **Seguro** | Todo mundo | Só o que não atrapalha nada no dia a dia |
+| **Máximo** | Quem quer o PC todo para o jogo | O Seguro, mais plano de alto desempenho, menos animações e menos coisa rodando escondida |
+| **Do meu jeito** | Quem gosta de escolher | Você liga e desliga um por um |
+
+Impressora, Bluetooth, hibernação, Copilot e Xbox nunca entram em um perfil. Só você liga, um por um.
+
+## Todos os ajustes
+
+Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC.
+
+<details>
+<summary><b>Jogos</b>, 7 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar a gravação em segundo plano** | Alivia os jogos em alguns PCs. | O Windows deixa de guardar o que acabou de acontecer no jogo. | Seguro |
+| **Ligar o Modo de Jogo** | Ajuda quando o PC está com muita coisa aberta. | Nada. | Seguro |
+| **Usar o plano de alto desempenho** | O processador responde mais rápido. | O PC esquenta e gasta mais energia. | Máximo |
+| **Placa de vídeo cuida da própria fila** | Pode aliviar o processador. Em muitos PCs muda pouco. | Só vale depois de reiniciar. | Só se você ligar |
+| **Apertar Shift 5 vezes sem sair do jogo** | O aviso das teclas de aderência não aparece mais no meio da partida. | O atalho do Shift. Dá para ligar as teclas de aderência pelas Configurações. | Seguro |
+| **Melhorar jogos em janela** | Menos atraso em jogos que rodam em janela ou janela sem borda. | Nada na maioria dos jogos. Se algum ficar estranho, é só desfazer. | Seguro |
+| **Desligar a aceleração do mouse** | A mira anda sempre a mesma distância. Ajuda no controle, e não no desempenho. | O jeito que o ponteiro anda hoje. Leva uns dias para acostumar. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Memória</b>, 6 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Tirar programas do início** | O PC liga mais rápido e sobra memória. | Eles só abrem quando você clicar. | Seguro |
+| **Barrar apps em segundo plano** | Os apps da Microsoft Store usam menos memória e processador. | Você pode perder notificações desses apps. | Seguro |
+| **Impedir o Edge de rodar escondido** | Sobra memória quando você não está usando o Edge. | Ele abre um pouco mais devagar e mostra que é gerenciado por uma organização. | Máximo |
+| **Parar as coletas em segundo plano** | Acaba com picos de processador e de disco. Ajuda mais em PC com HD. | O Windows demora mais para saber se o seu PC aceita uma versão nova. | Máximo |
+| **Remover programas que você não usa** | Libera espaço e memória de verdade. | O programa. Para ter de volta, é só instalar de novo. | Só se você ligar |
+| **Tirar apps que vieram no Windows** | Menos coisa rodando e menos bagunça no menu Iniciar. | O app. Dá para colocar de volta. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Limpeza e disco</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Limpar arquivos temporários** | Libera espaço no disco. | Não tem volta. São sobras paradas há mais de uma semana. | Seguro |
+| **Limpar restos de atualizações** | Pode liberar alguns GB do Windows. | Não tem volta, e pode levar vários minutos. | Máximo |
+| **Manter o cuidado do SSD ligado** | O SSD continua saudável por mais tempo. | Nada. | Seguro |
+| **Desligar a hibernação** | Libera vários GB no disco. | A opção Hibernar e a inicialização rápida. O PC pode demorar mais para ligar. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Privacidade</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar o ID de anúncio** | Os apps não usam mais esse código para escolher propaganda para você. | Nada que se note. | Seguro |
+| **Enviar só os dados obrigatórios** | A Microsoft recebe menos informação sobre o seu uso. | Nada que se note. | Seguro |
+| **Tirar a internet da busca do Iniciar** | A busca mostra só o que está no seu PC. | Pesquisar na internet direto pelo menu Iniciar. | Máximo |
+| **Desligar o Recall** | O Windows não guarda imagens do que aparece na sua tela. | O recurso e as imagens que ele já guardou. As imagens não voltam. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Windows</b>, 8 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Diminuir as animações do Windows** | As janelas abrem mais rápido. Ajuda mais em PC fraco. | Os efeitos visuais do Windows. | Máximo |
+| **Parar de enviar atualizações para outros PCs** | O Windows não usa mais a sua internet para mandar atualizações para outras pessoas. | Nada que se note. Suas atualizações vêm direto da Microsoft. | Seguro |
+| **Desligar a transparência** | A placa de vídeo trabalha um pouco menos. Ajuda mais em vídeo integrado. | O efeito de vidro da barra de tarefas e dos menus. | Máximo |
+| **Desligar os widgets** | Alguns processos a menos na memória. | O painel de widgets. | Seguro |
+| **Tirar o Copilot** | Um app a menos no PC. | O Copilot. Ele volta pela Microsoft Store. | Só se você ligar |
+| **Tirar os apps do Xbox** | Libera espaço e tira processos do Xbox. | O Game Pass. Jogos da Microsoft, como o Minecraft, podem parar de abrir. | Só se você ligar |
+| **Desligar a impressão** | Um serviço a menos rodando. | A impressora para de funcionar, e a impressão em PDF do Windows também. | Só se você ligar |
+| **Desligar o Bluetooth** | Um serviço a menos rodando. | Fones, controles e celulares não conectam mais por Bluetooth. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Modo avançado</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar a Integridade de Memória** | Um teste com placa de vídeo de ponta ganhou uns 5% de FPS. Em outro, quase nada. | Os vírus têm mais facilidade para atacar, e alguns anti-cheats pedem ela ligada. | Só se você confirmar |
+| **Pausar as atualizações do Windows por 7 dias** | Nada baixa no meio da partida. | Você fica sem as correções de segurança nesses dias. | Só se você confirmar |
+| **Desligar o pré-carregamento de programas** | O Windows usa um pouco menos de memória e de disco. | Abrir programas pode ficar mais lento. | Só se você confirmar |
+| **Desligar a busca do Windows** | Alivia o disco em PC com HD. | Procurar arquivos fica demorado. | Só se você confirmar |
+
+</details>
+
+
+## O que o Kuvix não faz, e por quê
+
+| Truque famoso | Por que ficou de fora |
+|---|---|
+| Limpar a memória RAM | Joga fora o que o Windows guardou para abrir rápido. No melhor caso, não muda nada |
+| Limpar o registro | Não deixa o PC mais rápido, e um erro pode obrigar a reinstalar o Windows |
+| Comandos `bcdedit` para FPS | O PC pode não ligar mais |
+| Desligar o arquivo de paginação | Os jogos podem fechar sozinhos |
+| Forçar o relógio do Windows | Desde 2020, quase não afeta os outros programas |
+| Prometer um FPS | Depende do seu PC e do seu jogo. Por isso ele mede |
+
+## Como instalar
+
+1. **[Baixe o Instalar-Kuvix-1.0.0.exe](https://github.com/Redumbra/kuvix/releases/latest/download/Instalar-Kuvix-1.0.0.exe)**, com 49 MB
+2. Abra o arquivo e siga as telas
+3. Abra o Kuvix, olhe a lista do que vai ser feito e clique em **Otimizar**
+
+> [!NOTE]
+> O Windows pode dizer que não conhece o programa. Isso acontece com todo programa novo que não tem a assinatura digital paga. Clique em **Mais informações** e depois em **Executar assim mesmo**. Baixe sempre por esta página.
+
+**Precisa de:** Windows 10 (versão 2004 ou mais nova) ou Windows 11, de 64 bits, e uns 170 MB livres. Não precisa instalar mais nada.
+
+## Perguntas comuns
+
+<details>
+<summary><b>Quanto FPS eu vou ganhar?</b></summary>
+<br>
+
+Depende do que está segurando o seu PC. Se for o monitor em 60 Hz, a memória lenta ou programas abertos, dá para sentir. Se a placa de vídeo já trabalha no máximo, os ajustes do Windows mudam pouco, e o Kuvix fala isso. Meça antes e depois na tela Jogos.
+</details>
+
+<details>
+<summary><b>Pode estragar o meu PC?</b></summary>
+<br>
+
+O Kuvix anota como cada coisa estava antes de mexer e cria um ponto de restauração do Windows, se você quiser. Os ajustes foram testados no Windows 10 e no 11: aplicar, reiniciar e desfazer. Ele não mexe na BIOS e não apaga seus arquivos pessoais.
+</details>
+
+<details>
+<summary><b>Ele mexe nos meus jogos?</b></summary>
+<br>
+
+Não. O Kuvix não entra no jogo, não muda os arquivos dele e não mostra nada por cima. O medidor só lê o que o próprio Windows já anota sobre os quadros.
+
+Uma atenção: alguns jogos com anti-cheat pedem a Integridade de Memória ligada. Desligar ela, no modo avançado, pode impedir esses jogos de abrir.
+</details>
+
+<details>
+<summary><b>Preciso desligar o antivírus?</b></summary>
+<br>
+
+Não. Nunca desligue o antivírus porque um programa pediu.
+</details>
+
+<details>
+<summary><b>Funciona em notebook?</b></summary>
+<br>
+
+Ele foi feito para funcionar, e esconde os ajustes que não combinam com notebook, como o plano de alto desempenho. Mas os testes até agora foram em PC de mesa. Se algo ficar estranho, desfaça e conte para a gente.
+</details>
+
+<details>
+<summary><b>Como ele atualiza?</b></summary>
+<br>
+
+O Kuvix avisa quando sai versão nova e atualiza com um clique. Cada versão tem uma assinatura própria: se o arquivo for falso ou trocado, ele se recusa a instalar.
+</details>
+
+<details>
+<summary><b>Como eu removo?</b></summary>
+<br>
+
+Se quiser tudo como antes, clique em **Desfazer tudo** primeiro. Depois, remova o Kuvix nas Configurações do Windows, em Aplicativos. Se algum ajuste ainda estiver valendo, fica só o histórico, para você poder desfazer se instalar de novo.
+</details>
 
 ## Privacidade
 
 - Funciona sem conta
-- Usa a internet só para saber se saiu versão nova, e dá para desligar
+- A internet só é usada para saber se saiu versão nova, e dá para desligar
 - Nada sobre o seu PC é enviado
 
-## Achou um problema?
+## Deu algum problema?
 
-No Kuvix, abra Configurações e clique em **Salvar relatório**. Leia o arquivo e mande para quem convidou você.
+Abra o Kuvix, vá em **Configurações** e clique em **Salvar relatório**. É um arquivo de texto com o que ele viu e fez, sem o seu nome nem a lista dos seus programas. Leia e mande para quem está ajudando você.
+
+<!-- DISCORD -->
 
 ---
 
-Aqui ficam só os instaladores. O código é fechado. Todos os direitos reservados. O medidor de FPS usa o [PresentMon](https://github.com/GameTechDev/PresentMon), da Intel, com licença MIT.
+<p align="center">
+  <sub>Feito no Brasil. Aqui ficam só os instaladores: o código é fechado, e todos os direitos são reservados.<br>
+  O medidor de FPS usa o PresentMon, da Intel, com licença MIT. Windows é uma marca da Microsoft.</sub>
+</p>
