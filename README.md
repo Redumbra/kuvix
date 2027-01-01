@@ -157,7 +157,93 @@ Impressora, Bluetooth, hibernação, Copilot e Xbox nunca entram em um perfil. S
 
 Clique para abrir cada grupo. O Kuvix só mostra os que servem no seu PC. O que troca segurança por desempenho fica no modo avançado, desligado: pede confirmação, e nenhum perfil liga sozinho.
 
-AJUSTES
+<details>
+<summary><b>Jogos</b>, 7 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar a gravação em segundo plano** | Alivia os jogos em alguns PCs. | O Windows deixa de guardar o que acabou de acontecer no jogo. | Seguro |
+| **Ligar o Modo de Jogo** | Ajuda quando o PC está com muita coisa aberta. | Nada. | Seguro |
+| **Usar o plano de alto desempenho** | O processador responde mais rápido. | O PC esquenta e gasta mais energia. | Máximo |
+| **Placa de vídeo cuida da própria fila** | Pode aliviar o processador. Em muitos PCs muda pouco. | Só vale depois de reiniciar. | Só se você ligar |
+| **Apertar Shift 5 vezes sem sair do jogo** | O aviso das teclas de aderência não aparece mais no meio da partida. | O atalho do Shift. Dá para ligar as teclas de aderência pelas Configurações. | Seguro |
+| **Melhorar jogos em janela** | Menos atraso em jogos que rodam em janela ou janela sem borda. | Nada na maioria dos jogos. Se algum ficar estranho, é só desfazer. | Seguro |
+| **Desligar a aceleração do mouse** | A mira anda sempre a mesma distância. Ajuda no controle, e não no desempenho. | O jeito que o ponteiro anda hoje. Leva uns dias para acostumar. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Memória</b>, 6 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Tirar programas do início** | O PC liga mais rápido e sobra memória. | Eles só abrem quando você clicar. | Seguro |
+| **Barrar apps em segundo plano** | Os apps da Microsoft Store usam menos memória e processador. | Você pode perder notificações desses apps. | Seguro |
+| **Impedir o Edge de rodar escondido** | Sobra memória quando você não está usando o Edge. | Ele abre um pouco mais devagar e mostra que é gerenciado por uma organização. | Máximo |
+| **Parar as coletas em segundo plano** | Acaba com picos de processador e de disco. Ajuda mais em PC com HD. | O Windows demora mais para saber se o seu PC aceita uma versão nova. | Máximo |
+| **Remover programas que você não usa** | Libera espaço e memória de verdade. | O programa. Para ter de volta, é só instalar de novo. | Só se você ligar |
+| **Tirar apps que vieram no Windows** | Menos coisa rodando e menos bagunça no menu Iniciar. | O app. Dá para colocar de volta. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Limpeza e disco</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Limpar arquivos temporários** | Libera espaço no disco. | Não tem volta. São sobras paradas há mais de uma semana. | Seguro |
+| **Limpar restos de atualizações** | Pode liberar alguns GB do Windows. | Não tem volta, e pode levar vários minutos. | Máximo |
+| **Manter o cuidado do SSD ligado** | O SSD continua saudável por mais tempo. | Nada. | Seguro |
+| **Desligar a hibernação** | Libera vários GB no disco. | A opção Hibernar e a inicialização rápida. O PC pode demorar mais para ligar. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Privacidade</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar o ID de anúncio** | Os apps não usam mais esse código para escolher propaganda para você. | Nada que se note. | Seguro |
+| **Enviar só os dados obrigatórios** | A Microsoft recebe menos informação sobre o seu uso. | Nada que se note. | Seguro |
+| **Tirar a internet da busca do Iniciar** | A busca mostra só o que está no seu PC. | Pesquisar na internet direto pelo menu Iniciar. | Máximo |
+| **Desligar o Recall** | O Windows não guarda imagens do que aparece na sua tela. | O recurso e as imagens que ele já guardou. As imagens não voltam. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Windows</b>, 8 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Diminuir as animações do Windows** | As janelas abrem mais rápido. Ajuda mais em PC fraco. | Os efeitos visuais do Windows. | Máximo |
+| **Parar de enviar atualizações para outros PCs** | O Windows não usa mais a sua internet para mandar atualizações para outras pessoas. | Nada que se note. Suas atualizações vêm direto da Microsoft. | Seguro |
+| **Desligar a transparência** | A placa de vídeo trabalha um pouco menos. Ajuda mais em vídeo integrado. | O efeito de vidro da barra de tarefas e dos menus. | Máximo |
+| **Desligar os widgets** | Alguns processos a menos na memória. | O painel de widgets. | Seguro |
+| **Tirar o Copilot** | Um app a menos no PC. | O Copilot. Ele volta pela Microsoft Store. | Só se você ligar |
+| **Tirar os apps do Xbox** | Libera espaço e tira processos do Xbox. | O Game Pass. Jogos da Microsoft, como o Minecraft, podem parar de abrir. | Só se você ligar |
+| **Desligar a impressão** | Um serviço a menos rodando. | A impressora para de funcionar, e a impressão em PDF do Windows também. | Só se você ligar |
+| **Desligar o Bluetooth** | Um serviço a menos rodando. | Fones, controles e celulares não conectam mais por Bluetooth. | Só se você ligar |
+
+</details>
+
+<details>
+<summary><b>Modo avançado</b>, 4 ajustes</summary>
+<br>
+
+| Ajuste | O que melhora | O que você perde | Onde entra |
+|---|---|---|---|
+| **Desligar a Integridade de Memória** | Um teste com placa de vídeo de ponta ganhou uns 5% de FPS. Em outro, quase nada. | Os vírus têm mais facilidade para atacar, e alguns anti-cheats pedem ela ligada. | Só se você confirmar |
+| **Pausar as atualizações do Windows por 7 dias** | Nada baixa no meio da partida. | Você fica sem as correções de segurança nesses dias. | Só se você confirmar |
+| **Desligar o pré-carregamento de programas** | O Windows usa um pouco menos de memória e de disco. | Abrir programas pode ficar mais lento. | Só se você confirmar |
+| **Desligar a busca do Windows** | Alivia o disco em PC com HD. | Procurar arquivos fica demorado. | Só se você confirmar |
+
+</details>
+
 
 ## O que o Kuvix não faz, e por quê
 
